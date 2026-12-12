@@ -1,7 +1,7 @@
 services:
   postgres-kc:
     container_name: postgresql-kc
-    image: 'postgres:18'
+    image: 'postgres:19'
     hostname: 'pgkc'
     environment:
       - 'POSTGRES_DB=keycloak'
